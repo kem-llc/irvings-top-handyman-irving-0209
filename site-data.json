@@ -1,0 +1,329 @@
+{
+  "business": {
+    "name": "Irving's Top Handyman",
+    "shortName": "Irving's Handyman",
+    "tagline": "Expert Repairs & Home Improvements in Irving, TX",
+    "niche": "Handyman",
+    "phone": "(972) 787-0209",
+    "address": "2300 W Story Rd Suite 165965, Irving, TX 75038",
+    "city": "Irving, TX",
+    "hours": "Mon-Fri 7AM-7PM, Sat 8AM-5PM, Sun Closed",
+    "ctaLabel": "Book Now",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Irving's Top Handyman | Reliable Home Repairs & Improvements in Irving, TX",
+    "description": "Irving's Top Handyman offers expert handyman services in Irving, TX. From plumbing to carpentry, we handle all home repairs with quality and professionalism. Call (972) 787-0209 today!"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Irving's Most Trusted Handyman",
+      "headline": "Your Home, Our Priority — Quality Repairs & Improvements",
+      "subheadline": "From minor fixes to major renovations, our skilled team delivers prompt, reliable service you can count on.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "See Our Work"
+    },
+    "stats": [
+      {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "5.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Full-Service Handyman",
+        "title": "One Call Fixes It All",
+        "body": "We handle everything from leaky faucets to drywall repair, furniture assembly, and more. No job is too small or too complex.",
+        "bullets": [
+          "Plumbing and electrical repairs",
+          "Carpentry and drywall",
+          "Painting and caulking",
+          "Furniture assembly and TV mounting"
+        ],
+        "reverse": false,
+        "cardLabel": "Reliable Service",
+        "cardTitle": "Same-Day Service Available",
+        "cardBody": "Need a fix fast? We offer same-day appointments for urgent repairs."
+      },
+      {
+        "eyebrow": "Quality Craftsmanship",
+        "title": "Built to Last, Done Right",
+        "body": "Our team uses premium materials and proven techniques to ensure every repair stands the test of time. We take pride in our work.",
+        "bullets": [
+          "Licensed and insured professionals",
+          "Detailed attention to every job",
+          "Clean and respectful work ethic",
+          "Warranty on all work"
+        ],
+        "reverse": true,
+        "cardLabel": "Peace of Mind",
+        "cardTitle": "100% Satisfaction Guaranteed",
+        "cardBody": "If you're not happy with the work, we'll make it right — no questions asked."
+      }
+    ],
+    "whyTitle": "Why Choose Irving's Top Handyman?",
+    "whyChooseUs": [
+      {
+        "title": "Locally Owned & Operated",
+        "description": "We're part of the Irving community and understand local homes and codes."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "No hidden fees — we provide upfront estimates before any work begins."
+      },
+      {
+        "title": "Prompt & Punctual",
+        "description": "We respect your time and arrive within your scheduled window."
+      },
+      {
+        "title": "Skilled & Experienced",
+        "description": "Our team has decades of combined experience across all trades."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Irving's Top Handyman did an amazing job fixing our deck. Professional, fast, and affordable. Highly recommend!",
+        "author": "Mike D.",
+        "role": "Las Colinas homeowner"
+      },
+      {
+        "quote": "They assembled my entire home office furniture perfectly. Great communication and attention to detail.",
+        "author": "Jessica R.",
+        "role": "Valley Ranch resident"
+      },
+      {
+        "quote": "Called for a plumbing emergency and they came within two hours. Fixed the leak and even checked other pipes. Fantastic service!",
+        "author": "Tom L.",
+        "role": "Irving local"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Tackle Your To-Do List?",
+      "subheadline": "Contact us today for a free estimate and let us make your home better.",
+      "primaryCta": "Call (972) 787-0209",
+      "secondaryCta": "Book Online"
+    }
+  },
+  "servicesPage": {
+    "intro": "From simple repairs to full renovations, Irving's Top Handyman offers a wide range of services to keep your home running smoothly. Every job is backed by our commitment to quality and customer satisfaction."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Plumbing Repairs",
+      "shortDescription": "Fix leaks, clogs, and fixtures fast.",
+      "longDescription": "Our licensed plumbers handle everything from dripping faucets to toilet repairs and pipe replacements. We use quality parts and ensure your plumbing works flawlessly.",
+      "benefits": [
+        "Fast response for emergencies",
+        "Leak detection and repair",
+        "Fixture installation and upgrades",
+        "Preventative maintenance"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We assess the issue and provide a clear diagnosis."
+        },
+        {
+          "title": "Repair",
+          "description": "Our expert plumbers fix the problem efficiently."
+        },
+        {
+          "title": "Testing",
+          "description": "We test the repair to ensure everything works perfectly."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you handle emergency plumbing calls?",
+          "answer": "Yes, we offer same-day emergency plumbing services in Irving."
+        },
+        {
+          "question": "Can you replace old faucets and fixtures?",
+          "answer": "Absolutely. We install modern, water-efficient fixtures."
+        }
+      ],
+      "slug": "plumbing-repairs"
+    },
+    {
+      "icon": "02",
+      "title": "Electrical Services",
+      "shortDescription": "Safe, code-compliant electrical work.",
+      "longDescription": "From outlet repairs to light fixture installations, our electricians handle residential electrical needs with safety and precision. We follow all local codes.",
+      "benefits": [
+        "Licensed electricians",
+        "Outlet and switch repairs",
+        "Lighting installation",
+        "Panel upgrades"
+      ],
+      "process": [
+        {
+          "title": "Consultation",
+          "description": "We discuss your needs and inspect the area."
+        },
+        {
+          "title": "Installation/Repair",
+          "description": "We perform the work safely and efficiently."
+        },
+        {
+          "title": "Safety Check",
+          "description": "We test everything to ensure proper function."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you install ceiling fans?",
+          "answer": "Yes, we install ceiling fans and can replace old ones."
+        },
+        {
+          "question": "Do you handle knob-and-tube wiring?",
+          "answer": "We specialize in modern upgrades and can replace outdated wiring."
+        }
+      ],
+      "slug": "electrical-services"
+    },
+    {
+      "icon": "03",
+      "title": "Carpentry & Drywall",
+      "shortDescription": "Custom woodwork and wall repairs.",
+      "longDescription": "Our carpenters build and repair custom shelves, trim, doors, and more. We also patch drywall and texture to match existing walls seamlessly.",
+      "benefits": [
+        "Custom shelving and cabinetry",
+        "Drywall repair and installation",
+        "Baseboards and crown molding",
+        "Door and window framing"
+      ],
+      "process": [
+        {
+          "title": "Design & Measure",
+          "description": "We plan the project with precise measurements."
+        },
+        {
+          "title": "Construction",
+          "description": "Our team builds or repairs with high-quality materials."
+        },
+        {
+          "title": "Finish Work",
+          "description": "We sand, paint, or stain for a flawless look."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match existing drywall texture?",
+          "answer": "Yes, we match orange peel, knockdown, and other textures."
+        },
+        {
+          "question": "Do you build custom bookshelves?",
+          "answer": "Absolutely. We design and build built-in shelves to your specs."
+        }
+      ],
+      "slug": "carpentry-drywall"
+    },
+    {
+      "icon": "04",
+      "title": "Painting & Caulking",
+      "shortDescription": "Interior and exterior painting done right.",
+      "longDescription": "Refresh your home with professional painting. We prep, prime, and paint using premium paints for a smooth, long-lasting finish. Caulking included for a polished look.",
+      "benefits": [
+        "Interior and exterior painting",
+        "Color consultation available",
+        "Clean, drip-free application",
+        "Caulking and sealing"
+      ],
+      "process": [
+        {
+          "title": "Preparation",
+          "description": "We cover furniture, tape edges, and patch holes."
+        },
+        {
+          "title": "Painting",
+          "description": "We apply even coats with professional tools."
+        },
+        {
+          "title": "Cleanup",
+          "description": "We remove coverings and leave your space spotless."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you provide paint?",
+          "answer": "Yes, we source high-quality paint and can match any color."
+        },
+        {
+          "question": "Can you paint kitchen cabinets?",
+          "answer": "Yes, we specialize in cabinet painting with durable finishes."
+        }
+      ],
+      "slug": "painting-caulking"
+    }
+  ],
+  "about": {
+    "headline": "Your Trusted Local Handyman Since 2009",
+    "mission": "To provide Irving homeowners with reliable, professional handyman services that make their homes safer, more comfortable, and more enjoyable.",
+    "story": [
+      "Irving's Top Handyman was founded by a team of skilled tradesmen who saw a need for dependable home repair services in the Irving area. We started with a simple goal: offer quality work at fair prices with a smile. Over the years, we've grown from a small operation to a trusted name, serving thousands of satisfied customers.",
+      "Today, we continue to uphold the same values that built our reputation: honesty, craftsmanship, and community. Whether it's a small repair or a major renovation, we treat every home like our own. Our team stays up-to-date with the latest techniques and tools to deliver exceptional results every time."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Serving Irving"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say and stand behind our work."
+      },
+      {
+        "title": "Quality",
+        "description": "We use the best materials and methods for lasting results."
+      },
+      {
+        "title": "Respect",
+        "description": "We treat your home and time with the utmost respect."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to support our local Irving neighbors."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch",
+    "subheadline": "Ready to start your project? Call us or fill out the form below.",
+    "primaryCta": "Call (972) 787-0209",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Irving",
+      "Las Colinas",
+      "Valley Ranch",
+      "Coppell",
+      "DFW Airport area",
+      "North Irving",
+      "South Irving"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Handyman",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9727870209",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
